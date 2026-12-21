@@ -32,7 +32,8 @@ I work end to end on AI-assisted decision workflows, from the APIs to the agents
 ### [claimcascade](https://github.com/ashishvelaparthi17/claimcascade): cost-aware claims intake on open models
 - A **fine-tuned 1.5B model (LoRA)** handles routine claim messages, uncertain ones go to a **7B model**, and disagreements go to a **human**
 - Routing thresholds are **calibrated against an error budget** on a validation split and reported once on a held-out test set
-- **Labels-first synthetic data** with a quality gate, so training labels are never model guesses<!--RESULT-->
+- **Labels-first synthetic data** with a quality gate, so training labels are never model guesses
+- **Results on held-out test:** the fine-tuned 1.5B model routes **99.1%** of messages correctly with a **0.9%** critical error rate, vs **80.6%** and **14.1%** for the prompted 7B
 - Production-shaped: **FastAPI** service that fails safe to human review, **Prometheus** metrics, **Docker**, CI on Python 3.11–3.13
 - Runs entirely on a laptop at **$0** in API costs
 
