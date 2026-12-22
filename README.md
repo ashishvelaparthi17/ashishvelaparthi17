@@ -4,7 +4,7 @@ Software Engineer focused on **Backend & AI Systems**: I build reliable backend 
 
 - 🛡️ Currently building **production AI services for insurance compliance**: automated decisions, human review for high-risk cases, and full audit trails
 - 🧠 Building **[claimcascade](https://github.com/ashishvelaparthi17/claimcascade)**: an LLM cascade that sends each request to the cheapest model that can handle it safely
-- 📍 Phoenix, AZ · M.S. Information Technology, Arizona State University
+- 🎓 M.S. Information Technology, Arizona State University
 
 ---
 
