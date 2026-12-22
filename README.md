@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Ashish Velaparthi
 
-Software Engineer (4.5+ years) focused on **Backend + Production AI**: building reliable, scalable systems and LLM applications that are safe to automate.
+Software Engineer focused on **Backend & AI Systems**: I build reliable backend systems for AI, so automated decisions are safe, measurable and affordable.
 
 - 🛡️ Currently building **production AI services for insurance compliance**: automated decisions, human review for high-risk cases, and full audit trails
 - 🧠 Building **[claimcascade](https://github.com/ashishvelaparthi17/claimcascade)**: an LLM cascade that sends each request to the cheapest model that can handle it safely
@@ -8,7 +8,7 @@ Software Engineer (4.5+ years) focused on **Backend + Production AI**: building 
 
 ---
 
-## 💼 What I do now (Backend & AI Engineering in Insurance)
+## 💼 What I do now (Backend & AI Systems in Insurance)
 I work end to end on AI-assisted decision workflows, from the APIs to the agents to production operations.
 
 **AI & Agents**
@@ -23,7 +23,6 @@ I work end to end on AI-assisted decision workflows, from the APIs to the agents
 
 **Production Engineering**
 - Ship **observability** from day one: structured logs, metrics, traces, alerts
-- Earlier in my career: **Kafka** streaming at very high event volumes, **PySpark + Airflow** pipelines over terabytes of data, and **Go** microservices for real-time analytics
 
 ---
 
@@ -45,7 +44,7 @@ I work end to end on AI-assisted decision workflows, from the APIs to the agents
 
 ### 👨‍💻 Languages
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-1F2937?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -54,9 +53,7 @@ I work end to end on AI-assisted decision workflows, from the APIs to the agents
 ![LoRA](https://img.shields.io/badge/LoRA%20Fine--tuning-6E40C9?style=for-the-badge)
 ![MLX](https://img.shields.io/badge/MLX-111111?style=for-the-badge&logo=apple&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000)
-![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge)
 ![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-01A88D?style=for-the-badge&logo=amazonaws&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-111111?style=for-the-badge&logo=langchain&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG%20Pipelines-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)
 ![Evals](https://img.shields.io/badge/LLM%20Evaluation-0F172A?style=for-the-badge)
 
@@ -69,26 +66,19 @@ I work end to end on AI-assisted decision workflows, from the APIs to the agents
 ### 🗄️ Data, Databases & Messaging
 ![Postgres](https://img.shields.io/badge/Postgres-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-111111?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
 ### ☁️ Cloud, Containers & CI/CD
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=black)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326ce5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-2C5263?style=for-the-badge&logo=jenkins&logoColor=white)
 
 ### 🧪 Testing & Observability
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=for-the-badge&logo=amazonaws&logoColor=black)
-![Splunk](https://img.shields.io/badge/Splunk-111111?style=for-the-badge&logo=splunk&logoColor=white)
 
 ---
 
