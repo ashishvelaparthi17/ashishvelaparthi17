@@ -3,7 +3,8 @@
 Software Engineer focused on **Backend & AI Systems**: I build reliable backend systems for AI, so automated decisions are safe, measurable and affordable.
 
 - 🛡️ Currently building **production AI services for insurance compliance**: automated decisions, human review for high-risk cases, and full audit trails
-- 🧠 Building **[claimcascade](https://github.com/ashishvelaparthi17/claimcascade)**: an LLM cascade that sends each request to the cheapest model that can handle it safely
+- 🧠 Built **[claimcascade](https://github.com/ashishvelaparthi17/claimcascade)**: an LLM cascade that sends each request to the cheapest model that can handle it safely
+- 🧪 Built **[agentmisstep](https://github.com/ashishvelaparthi17/agentmisstep)**: breaks an AI agent's tools on purpose, then checks whether it did the right thing and reported it truthfully
 - 🎓 M.S. Information Technology, Arizona State University
 
 ---
@@ -28,6 +29,13 @@ I work end to end on AI-assisted decision workflows, from the APIs to the agents
 
 ## 🚀 What I'm building (Reliable, affordable LLMs)
 
+### [agentmisstep](https://github.com/ashishvelaparthi17/agentmisstep): fault-injection tests for AI agents
+- Breaks one tool at a time (**timeouts, outages, pending actions, cut-off data, injected instructions**) and compares what the agent *said* with what *really changed*
+- Verdicts come from a log of real changes, so there is **no AI judge** to trust
+- **Results on 1,680 runs of Qwen2.5-7B:** correct outcomes under faults went from **43%** to **76%** with a small code guard (idempotent retries, "done" checked against the record). A more careful prompt alone reached **44%**
+- **Known gap:** the guard does nothing about injected instructions or made-up amounts
+- A **CI gate** with significance tests, so builds fail on real drops and not on noise
+
 ### [claimcascade](https://github.com/ashishvelaparthi17/claimcascade): cost-aware claims intake on open models
 - A **fine-tuned 1.5B model (LoRA)** handles routine claim messages, uncertain ones go to a **7B model**, and disagreements go to a **human**
 - Routing thresholds are **calibrated against an error budget** on a validation split and reported once on a held-out test set
@@ -36,7 +44,7 @@ I work end to end on AI-assisted decision workflows, from the APIs to the agents
 - Production-shaped: **FastAPI** service that fails safe to human review, **Prometheus** metrics, **Docker**, CI on Python 3.11–3.13
 - Runs entirely on a laptop at **$0** in API costs
 
-**Next:** testing tools for AI agents, and a retrieval-grounded assistant for production incidents.
+**Next:** testing agentmisstep on more model families.
 
 ---
 
